@@ -34,3 +34,5 @@ export interface Translation {
     translatedText: string;
     language: string;
 }
+
+export type TranslationResponse = Translation;

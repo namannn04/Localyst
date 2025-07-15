@@ -6,10 +6,11 @@ const StorefrontBuilder = () => {
     const [contactInfo, setContactInfo] = useState('');
     const [location, setLocation] = useState('');
 
-    const handleSubmit = (e) => {
-        e.preventDefault();
-        // Logic to handle form submission, e.g., saving to Firebase
+    const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
+    // Logic to handle form submission, e.g., saving to Firebase
     };
+
 
     return (
         <div className="storefront-builder">

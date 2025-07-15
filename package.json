@@ -14,6 +14,7 @@
     "@types/node": "^20.19.4",
     "@types/react": "^18.3.23",
     "@types/react-dom": "^18.3.7",
+    "@vitalets/google-translate-api": "^9.2.1",
     "autoprefixer": "^10.4.21",
     "firebase": "^10.14.1",
     "html2canvas": "^1.4.1",
